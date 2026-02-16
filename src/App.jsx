@@ -188,6 +188,10 @@ function App() {
           )}
         </aside>
       </div>
+
+      <footer className="app-footer">
+        <i>Contact : <a href="mailto:data@caslu.fr"> data@caslu.fr</a></i>
+      </footer>
     </div>
   )
 }
